@@ -107,8 +107,8 @@ Hoje curso **Engenharia da Computação na UFRPE**, construindo uma base sólida
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Smolk-ke&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&title_color=8B5CF6&icon_color=8B5CF6" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Smolk-ke&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&title_color=8B5CF6" alt="Linguagens mais usadas" />
+  <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api?username=Smolk-ke&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&title_color=8B5CF6&icon_color=8B5CF6" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Smolk-ke&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&title_color=8B5CF6" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
