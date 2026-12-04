@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/Smolk-ke">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o+%40+UFRPE;C+%E2%80%A2+Java+%E2%80%A2+HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript;Aprendendo+na+pr%C3%A1tica%2C+um+commit+por+vez+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o+%40+UFRPE;C+%E2%80%A2+Java+%E2%80%A2+HTML+%E2%80%A2+CSS+%E2%80%A2+JavaScript" alt="Typing SVG" />
   </a>
 </p>
 
