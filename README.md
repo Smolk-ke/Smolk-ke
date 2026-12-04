@@ -121,7 +121,7 @@ Hoje curso **Engenharia da Computação na UFRPE**, construindo uma base sólida
 
 - [x] Ingressar em Engenharia da Computação
 - [ ] Publicar meu primeiro site no ar
-- [ ] Concluir o Sistema-Loja com o grupo
+- [x] Concluir o Sistema-Loja com o grupo
 - [ ] Conseguir meu primeiro estágio na área
 - [ ] Fazer minha primeira contribuição open source
 - [ ] Desenvolver um projeto com Arduino / sistemas embarcados
